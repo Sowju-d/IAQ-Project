@@ -1,0 +1,17 @@
+SmartSense Air Quality Report - 2025-07-30 14:19:03
+--------------------------------------------
+User ID: SMRT937341
+Name   : Priya d
+Email  : dsowjanya44@gmail.com
+Mobile : 9972797346
+City   : Pune, State: Goa, Country: India
+Building Type: Office
+
+Temperature : 27.12 °C
+Humidity    : 67.90 %
+CO2 Level   : 1500 ppm
+Pressure    : 600.00 hPa
+Gas Value   : 915.9 Ω
+
+Predicted Air Quality: Good
+--------------------------------------------
