@@ -24,12 +24,12 @@ S3_BUCKET = "smartsense-reports"  # <-- REPLACE with your bucket name
 AWS_REGION = "eu-north-1"     # <-- REPLACE with your bucket's region (e.g., 'us-east-1')
 
 # Add these lines for direct credential setup
-AWS_ACCESS_KEY = "AKIAZG5U4KAJCHKUTAMN" # REPLACE with your AWS Access Key ID
-AWS_SECRET_KEY = "9QvSXG7EfNF6LDI58XH+tHyQBk8DRhySk/ePtbed" # REPLACE with your AWS Secret Access Key
+AWS_ACCESS_KEY = "    " # REPLACE with your AWS Access Key ID
+AWS_SECRET_KEY = "    " # REPLACE with your AWS Secret Access Key
 
 # Email Alert Settings
-EMAIL_ADDRESS = "sowjus345@gmail.com"      # <-- REPLACE with your sender email
-EMAIL_PASSWORD = "svjf qooi zmob rpxf"        # <-- REPLACE with your generated app password
+EMAIL_ADDRESS = "     "      # <-- REPLACE with your sender email
+EMAIL_PASSWORD = "    "        # <-- REPLACE with your generated app password
 
 # Paths
 USER_DB = 'smartsense.db'
@@ -431,4 +431,5 @@ def logout():
     return redirect(url_for('login'))
 
 if __name__ == '__main__':
+
     app.run(debug=True)
